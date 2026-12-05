@@ -1,0 +1,5 @@
+bin/
+obj/
+.cache/
+.env
+compile_commands.json
