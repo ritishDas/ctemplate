@@ -1,5 +1,5 @@
 CC            := gcc
-CFLAGS        := -std=c2x -Wall -Wextra -Werror -Iinclude -MMD -MP
+CFLAGS        := -std=c2x -Wall -Wextra -Werror -Iinclude -MMD -MP -DLOG_USE_COLOR 
 DEBUG_FLAGS   := -Og -g3 -fsanitize=address,undefined
 DEBUG_LDFLAGS := -fsanitize=address,undefined
 RELEASE_FLAGS := -O2 -DNDEBUG
