@@ -2,4 +2,5 @@ bin/
 obj/
 .cache/
 .env
+log.txt
 compile_commands.json
